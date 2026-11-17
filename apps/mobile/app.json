@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "ASTRA AI",
+    "slug": "astra-ai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.astraai.app"
+    },
+    "splash": {
+      "backgroundColor": "#080711"
+    }
+  }
+}

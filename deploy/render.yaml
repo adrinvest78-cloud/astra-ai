@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: astra-api
+    runtime: node
+    rootDir: apps/api
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    disk:
+      name: astra-api-data
+      mountPath: /opt/render/project/src/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: PORT
+        value: 10000
+      - key: JWT_SECRET
+        generateValue: true
+      - key: CORS_ORIGINS
+        value: https://astra.ai,https://www.astra.ai
+      - key: ASTRA_MEMORY_FILE
+        value: /opt/render/project/src/data/memory.json

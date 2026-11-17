@@ -1,0 +1,19 @@
+{
+  "users": {
+    "admin": {
+      "id": "user_1794930924857",
+      "username": "admin",
+      "passwordHash": "$2b$10$Yu2mic.TRer/ar80hfX1BOWi7hfoWeRHbdJW0/IE7o88vRxdy93aO",
+      "createdAt": "2026-11-17T15:55:24.857Z"
+    }
+  },
+  "conversations": {},
+  "projects": {},
+  "settings": {
+    "app_name": {
+      "value": "ASTRA AI Central",
+      "updatedAt": "2026-11-17T15:55:46.981Z",
+      "updatedBy": "user_1794930924857"
+    }
+  }
+}

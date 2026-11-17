@@ -1,0 +1,13 @@
+{
+  "name": "@astra/cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "bin": {
+    "astradev": "./src/index.js"
+  },
+  "scripts": {
+    "cli": "node src/index.js",
+    "typecheck": "tsc --noEmit"
+  }
+}
