@@ -1,0 +1,21 @@
+ASTRA AI 0.9.0
+================
+
+DOMÍNIO OFICIAL
+- Web: https://astra.ai
+- API: https://api.astra.ai
+
+A tela de login da Web e o App mobile já usam https://api.astra.ai como servidor padrão.
+
+PUBLICAÇÃO
+Há configurações preparadas para:
+- Web: deploy/web (Vercel)
+- API: deploy/render.yaml (Render)
+
+Leia DEPLOY-PUBLICO.md e deploy/README-PUBLICACAO.md para seguir os passos de publicação e DNS. Os domínios ainda precisam ser conectados nas contas de hospedagem e no provedor DNS. Este ZIP não publica o site sozinho.
+
+SEGURANÇA
+A API usa bcrypt, JWT com expiração, limite de tentativas, Helmet e CORS configurável. O Blueprint do Render gera o segredo JWT e cria disco persistente.
+Antes de abrir ao público, migrar dados JSON para banco gerenciado e implementar proxy de IA no backend para proteger chaves de provedores.
+
+LOGIN SOCIAL: botões Google, Facebook e GitHub aparecem na Web, mas ficam desativados até implementar OAuth no servidor e cadastrar credenciais oficiais. O ZIP não simula autenticação.

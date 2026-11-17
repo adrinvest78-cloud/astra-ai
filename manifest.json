@@ -1,0 +1,12 @@
+{
+  "name": "ASTRA AI",
+  "version": "1.0.0",
+  "module": "ASTRA FLOW",
+  "web": "https://astra.ai",
+  "api": "https://api.astra.ai",
+  "auth": "required",
+  "deployment": {
+    "web": "Vercel",
+    "api": "Render"
+  }
+}

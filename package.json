@@ -1,0 +1,18 @@
+{
+  "name": "astra-ai-ecosystem",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "install:all": "npm install",
+    "dev:web": "npm run dev --workspace @astra/web",
+    "dev:api": "npm run dev --workspace @astra/api",
+    "dev:mobile": "npm run start --workspace @astra/mobile",
+    "cli": "npm run cli --workspace @astra/cli",
+    "build:web": "npm run build --workspace @astra/web",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  }
+}
